@@ -1,0 +1,282 @@
+/**
+ * Edzest Brand CSS Framework
+ * 
+ * A reusable CSS framework containing brand-specific components, fonts, and variables.
+ * Use this file in external projects to maintain brand consistency.
+ * 
+ * Note: Font paths are relative. Adjust paths based on your project structure.
+ */
+
+/* ============================================
+   Font Face Declarations
+   ============================================ */
+
+@font-face {
+    font-family: 'Sentient';
+    src: url('./assets/fonts/Sentient/Fonts/TTF/Sentient-Variable.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Sentient-Bold';
+    src: url('./assets/fonts/Sentient/Fonts/OTF/Sentient-Bold.otf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'GeneralSans';
+    src: url('./assets/fonts/GeneralSans_Complete/Fonts/OTF/GeneralSans-Regular.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'GeneralSans-Bold';
+    src: url('./assets/fonts/GeneralSans_Complete/Fonts/OTF/GeneralSans-Bold.otf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* ============================================
+   CSS Variables
+   ============================================ */
+
+:root {
+    --ez-primary-color: #4748AC;
+    --ez-secondary-color: #8A8BFF;
+    --ez-accent-color: #FFB870;
+    --ez-neutral-light-color: #F5F6FA;
+    --ez-neutral-dark-color: #2A2A40;
+    
+    /* Legacy variable names for backward compatibility */
+    --primary-color: var(--ez-primary-color);
+    --secondary-color: var(--ez-secondary-color);
+    --accent-color: var(--ez-accent-color);
+    --neutral-light-color: var(--ez-neutral-light-color);
+    --neutral-dark-color: var(--ez-neutral-dark-color);
+}
+
+/* ============================================
+   Base Reset
+   ============================================ */
+
+.ez-reset,
+.ez-reset * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ============================================
+   Logo Link Component
+   ============================================ */
+
+.ez-logo-link {
+    display: inline-block;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.ez-logo-link:hover {
+    opacity: 0.8;
+}
+
+.ez-logo-link img {
+    height: auto;
+    max-width: 100%;
+}
+
+/* ============================================
+   Button Components
+   ============================================ */
+
+.ez-action-button {
+    font-family: 'GeneralSans', Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 1rem 2.5rem;
+    background-color: var(--ez-primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 0.5rem;
+    align-self: flex-start;
+    min-width: 160px;
+}
+
+.ez-action-button:hover {
+    background-color: var(--ez-secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(71, 72, 172, 0.3);
+}
+
+.ez-action-button:active {
+    transform: translateY(0);
+}
+
+.ez-action-button:focus {
+    outline: 2px solid var(--ez-primary-color);
+    outline-offset: 2px;
+}
+
+/* Full width variant */
+.ez-action-button.ez-full-width {
+    width: 100%;
+    align-self: stretch;
+}
+
+/* ============================================
+   Typography Utilities
+   ============================================ */
+
+.ez-heading {
+    font-family: 'Sentient', Arial, sans-serif;
+    line-height: 1.2;
+    color: var(--ez-neutral-dark-color);
+}
+
+.ez-heading-h1 {
+    font-size: 3.5rem;
+    font-family: 'Sentient', Arial, sans-serif;
+    line-height: 1.2;
+    color: var(--ez-neutral-dark-color);
+}
+
+.ez-heading-h2 {
+    font-size: 2.5rem;
+    font-family: 'Sentient', Arial, sans-serif;
+    line-height: 1.2;
+    color: var(--ez-neutral-dark-color);
+}
+
+.ez-heading-h3 {
+    font-size: 1.75rem;
+    font-family: 'Sentient', Arial, sans-serif;
+    line-height: 1.2;
+    color: var(--ez-neutral-dark-color);
+}
+
+.ez-body-text {
+    font-family: 'GeneralSans', Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--ez-neutral-dark-color);
+}
+
+.ez-body-text-large {
+    font-family: 'GeneralSans', Arial, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--ez-neutral-dark-color);
+}
+
+.ez-body-text-small {
+    font-family: 'GeneralSans', Arial, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--ez-neutral-dark-color);
+}
+
+/* ============================================
+   Container Utilities
+   ============================================ */
+
+.ez-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 2rem;
+}
+
+.ez-container-narrow {
+    max-width: 800px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 2rem;
+}
+
+.ez-container-wide {
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 2rem;
+}
+
+/* ============================================
+   Responsive Utilities
+   ============================================ */
+
+@media (max-width: 1024px) {
+    .ez-heading-h1 {
+        font-size: 2.5rem;
+    }
+    
+    .ez-heading-h2 {
+        font-size: 2.25rem;
+    }
+    
+    .ez-container,
+    .ez-container-narrow,
+    .ez-container-wide {
+        padding: 0 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .ez-heading-h1 {
+        font-size: 2rem;
+    }
+    
+    .ez-heading-h2 {
+        font-size: 2rem;
+    }
+    
+    .ez-heading-h3 {
+        font-size: 1.5rem;
+    }
+    
+    .ez-body-text-large {
+        font-size: 1.1rem;
+    }
+    
+    .ez-action-button {
+        width: 100%;
+        align-self: stretch;
+    }
+    
+    .ez-container,
+    .ez-container-narrow,
+    .ez-container-wide {
+        padding: 0 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .ez-heading-h1 {
+        font-size: 1.75rem;
+    }
+    
+    .ez-heading-h2 {
+        font-size: 1.75rem;
+    }
+    
+    .ez-heading-h3 {
+        font-size: 1.25rem;
+    }
+    
+    .ez-body-text {
+        font-size: 0.9rem;
+    }
+    
+    .ez-body-text-large {
+        font-size: 1rem;
+    }
+}
+
