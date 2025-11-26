@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edzest Brand System</title>
+    <link rel="stylesheet" href="edzest-brand.css">
+    <link rel="stylesheet" href="brand-docs.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="brand-page-header">
+        <div class="container">
+            <a href="index.html" class="logo-link">
+                <span class="logo-text">Edzest Brand</span>
+            </a>
+        </div>
+    </header>
+
+    <div class="brand-content">
+        <!-- Table of Contents Sidebar -->
+        <aside class="table-of-contents-sidebar">
+            <div class="table-of-contents">
+                <ul class="toc-list">
+                    <li><a href="#getting-started">Getting Started</a></li>
+                    <li><a href="#colors">01 Colors</a></li>
+                    <li><a href="#typography">02 Typography</a></li>
+                    <li><a href="#typography-hierarchy">03 Typography Hierarchy</a></li>
+                    <li><a href="#buttons">04 Buttons</a></li>
+                    <li><a href="#css-variables">05 CSS Variables</a></li>
+                    <li><a href="#usage">How to Use</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <div class="brand-main-content">
+            <div class="brand-header">
+                <h1>Edzest Brand System</h1>
+                <p>A comprehensive design system with colors, typography, and reusable components for consistent brand experiences.</p>
+            </div>
+
+            <!-- Getting Started Section -->
+            <section id="getting-started" class="section">
+                <div class="section-number">00</div>
+                <h2>Getting Started</h2>
+                <p>Welcome to the Edzest Brand System. This CSS file provides a complete set of brand colors, typography, and component styles that you can use in any project.</p>
+            </section>
+
+            <!-- Colors Section -->
+            <section id="colors" class="section">
+                <div class="section-number">01</div>
+                <h2>Colors</h2>
+                <p>We use a carefully curated color palette to represent the Edzest brand. Here's our guidelines for how and where we use the colors for visual consistency and polish.</p>
+
+                <div class="subsection">
+                    <h3>Core Brand Colors</h3>
+                    
+                    <div class="color-grid">
+                        <div class="color-card">
+                            <div class="color-swatch" style="background-color: #4748AC;"></div>
+                            <div class="color-info">
+                                <h4>Primary</h4>
+                                <p>The main brand color. Used for primary CTAs, buttons, links, and key brand elements. It represents trust, professionalism, and expertise.</p>
+                                <div class="color-code">hex: #4748AC<br>rgb: 71, 72, 172</div>
+                            </div>
+                        </div>
+
+                        <div class="color-card">
+                            <div class="color-swatch" style="background-color: #8A8BFF;"></div>
+                            <div class="color-info">
+                                <h4>Secondary</h4>
+                                <p>A lighter variation of the primary color. Used for hover states, secondary buttons, and background sections. Adds depth and visual interest.</p>
+                                <div class="color-code">hex: #8A8BFF<br>rgb: 138, 139, 255</div>
+                            </div>
+                        </div>
+
+                        <div class="color-card">
+                            <div class="color-swatch" style="background-color: #FFB870;"></div>
+                            <div class="color-info">
+                                <h4>Accent</h4>
+                                <p>The brand accent color. Used for highlights, callouts, and drawing attention to important elements. Adds warmth and energy to the design.</p>
+                                <div class="color-code">hex: #FFB870<br>rgb: 255, 184, 112</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3>Neutral Colors</h3>
+                    
+                    <div class="color-grid">
+                        <div class="color-card">
+                            <div class="color-swatch" style="background-color: #2A2A40;"></div>
+                            <div class="color-info">
+                                <h4>Neutral Dark</h4>
+                                <p>Our version of black. Primarily used for heading text and high-contrast elements. Ensures excellent readability and hierarchy.</p>
+                                <div class="color-code">hex: #2A2A40<br>rgb: 42, 42, 64</div>
+                            </div>
+                        </div>
+
+                        <div class="color-card">
+                            <div class="color-swatch" style="background-color: #F5F6FA; border: 1px solid #e0e0e0;"></div>
+                            <div class="color-info">
+                                <h4>Neutral Light</h4>
+                                <p>Used as a neutral background color for sections. Provides subtle contrast and visual separation between content areas.</p>
+                                <div class="color-code">hex: #F5F6FA<br>rgb: 245, 246, 250</div>
+                            </div>
+                        </div>
+
+                        <div class="color-card">
+                            <div class="color-swatch" style="background-color: #FFFFFF; border: 1px solid #e0e0e0;"></div>
+                            <div class="color-info">
+                                <h4>White</h4>
+                                <p>Used as the primary background color and for text/icons on darker backgrounds. Provides clean, modern aesthetic.</p>
+                                <div class="color-code">hex: #FFFFFF<br>rgb: 255, 255, 255</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="usage-example">
+                    <h5>Color Usage Guidelines</h5>
+                    <p><strong>Primary (#4748AC):</strong> Buttons, links, borders, icons, section backgrounds<br>
+                    <strong>Secondary (#8A8BFF):</strong> Hover states, secondary backgrounds, accents<br>
+                    <strong>Accent (#FFB870):</strong> Highlights, callouts, special emphasis<br>
+                    <strong>Neutral Dark (#2A2A40):</strong> All heading text, high-contrast elements<br>
+                    <strong>Neutral Light (#F5F6FA):</strong> Section backgrounds, card backgrounds<br>
+                    <strong>White (#FFFFFF):</strong> Primary page background, card backgrounds, text on dark</p>
+                </div>
+            </section>
+
+            <!-- Typography Section -->
+            <section id="typography" class="section">
+                <div class="section-number">02</div>
+                <h2>Typography</h2>
+                <p>We use a combination of serif and sans-serif fonts across the Edzest brand. Sentient (serif) is used for headings and display text, while GeneralSans (sans-serif) is used for body text and UI elements.</p>
+
+                <div class="subsection">
+                    <h3>Sentient - Serif</h3>
+                    <p>Sentient is our primary typeface for headings, titles, and display text. It adds elegance and authority to our brand communication.</p>
+                    
+                    <div class="font-showcase">
+                        <div class="font-sample">
+                            <h5>Sentient - Regular</h5>
+                            <div class="sample" style="font-family: 'Sentient', Arial, serif;">Manage Projects Better!</div>
+                            <div class="description">Used for main headings, section titles, and prominent display text.</div>
+                        </div>
+                        <div class="font-sample">
+                            <h5>Sentient - Bold</h5>
+                            <div class="sample" style="font-family: 'Sentient', Arial, serif; font-weight: bold;">What is PMP®?</div>
+                            <div class="description">Used for emphasis in headings and important callouts.</div>
+                        </div>
+                    </div>
+
+                    <div class="usage-example">
+                        <h5>Usage Guidelines</h5>
+                        <p>• Use for all h1, h2, h3 headings<br>
+                        • Font sizes: 3.5rem (hero), 2.5rem (section headings), 1.75rem (card titles)<br>
+                        • Line-height: 1.2 for headings<br>
+                        • Color: var(--edzest-neutral-dark-color) for headings</p>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3>GeneralSans - Sans Serif</h3>
+                    <p>GeneralSans is our workhorse typeface for body text, descriptions, and all UI elements. It ensures excellent readability across all devices.</p>
+                    
+                    <div class="font-showcase">
+                        <div class="font-sample">
+                            <h5>GeneralSans - Regular</h5>
+                            <div class="sample" style="font-family: 'GeneralSans', Arial, sans-serif; font-size: 1.5rem;">Your one stop solution to confidently study for the PMP® exam and pass in the first attempt.</div>
+                            <div class="description">Used for body text, descriptions, paragraphs, and form inputs.</div>
+                        </div>
+                        <div class="font-sample">
+                            <h5>GeneralSans - Bold</h5>
+                            <div class="sample" style="font-family: 'GeneralSans', Arial, sans-serif; font-weight: bold; font-size: 1.5rem;">Enroll Now</div>
+                            <div class="description">Used for buttons, emphasis, and important UI elements.</div>
+                        </div>
+                    </div>
+
+                    <div class="usage-example">
+                        <h5>Usage Guidelines</h5>
+                        <p>• Use for all body text, paragraphs, and descriptions<br>
+                        • Font sizes: 1.25rem (subheadings), 1rem (body), 0.95rem (small text)<br>
+                        • Line-height: 1.6 for body text<br>
+                        • Font-weight: 400 (regular), 500-600 (medium/bold for emphasis)</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Typography Hierarchy Section -->
+            <section id="typography-hierarchy" class="section">
+                <div class="section-number">03</div>
+                <h2>Typography Hierarchy</h2>
+                <p>Our typography system creates clear visual hierarchy and ensures consistent communication across all touchpoints.</p>
+
+                <div class="font-showcase">
+                    <div class="font-sample">
+                        <h5>Hero Heading (H1)</h5>
+                        <div class="sample" style="font-family: 'Sentient', Arial, serif; font-size: 3.5rem; line-height: 1.2;">Manage Projects Better!</div>
+                        <div class="description">Font: Sentient | Size: 3.5rem | Line-height: 1.2 | Color: Neutral Dark</div>
+                    </div>
+
+                    <div class="font-sample">
+                        <h5>Section Heading (H2/H3)</h5>
+                        <div class="sample" style="font-family: 'Sentient', Arial, serif; font-size: 2.5rem; line-height: 1.2;">What is PMP®?</div>
+                        <div class="description">Font: Sentient | Size: 2.5rem | Line-height: 1.2 | Color: Neutral Dark</div>
+                    </div>
+
+                    <div class="font-sample">
+                        <h5>Subheading / Description</h5>
+                        <div class="sample" style="font-family: 'GeneralSans', Arial, sans-serif; font-size: 1.25rem; line-height: 1.6; font-weight: 400;">Your one stop solution to confidently study for the PMP® exam and pass in the first attempt.</div>
+                        <div class="description">Font: GeneralSans | Size: 1.25rem | Line-height: 1.6 | Weight: 400</div>
+                    </div>
+
+                    <div class="font-sample">
+                        <h5>Body Text</h5>
+                        <div class="sample" style="font-family: 'GeneralSans', Arial, sans-serif; font-size: 1rem; line-height: 1.6; font-weight: 400;">The PMP® exam is a globally recognized certification that validates your expertise in Project Management, making you stand out in the industry.</div>
+                        <div class="description">Font: GeneralSans | Size: 1rem | Line-height: 1.6 | Weight: 400</div>
+                    </div>
+
+                    <div class="font-sample">
+                        <h5>Button Text</h5>
+                        <div class="sample" style="font-family: 'GeneralSans', Arial, sans-serif; font-size: 1rem; font-weight: 500;">Enroll Now</div>
+                        <div class="description">Font: GeneralSans | Size: 1rem | Weight: 500-600</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Buttons Section -->
+            <section id="buttons" class="section">
+                <div class="section-number">04</div>
+                <h2>Buttons</h2>
+                <p>Buttons are a key interactive element in our design system. They guide users through actions and create clear calls-to-action throughout the interface.</p>
+
+                <div class="subsection">
+                    <h3>Primary Button</h3>
+                    <p>The primary button is used for main actions like "Enroll Now", "Learn More", and form submissions.</p>
+                    
+                    <div class="font-showcase">
+                        <div class="font-sample">
+                            <h5>Default State</h5>
+                            <div style="margin: 1rem 0;">
+                                <button class="edzest-button">Enroll Now</button>
+                            </div>
+                            <div class="description">Primary button with default styling</div>
+                        </div>
+                        <div class="font-sample">
+                            <h5>Button Variants</h5>
+                            <div style="margin: 1rem 0; display: flex; gap: 1rem; flex-wrap: wrap;">
+                                <button class="edzest-button">Primary</button>
+                                <button class="edzest-button edzest-button-secondary">Secondary</button>
+                                <button class="edzest-button edzest-button-accent">Accent</button>
+                                <button class="edzest-button edzest-button-outline">Outline</button>
+                            </div>
+                            <div class="description">Different button variants available</div>
+                        </div>
+                    </div>
+
+                    <div class="usage-example">
+                        <h5>Button Usage</h5>
+                        <p>Use the <code>.edzest-button</code> class for all primary actions. Add modifier classes like <code>.edzest-button-secondary</code>, <code>.edzest-button-accent</code>, or <code>.edzest-button-outline</code> for variations.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CSS Variables Section -->
+            <section id="css-variables" class="section">
+                <div class="section-number">05</div>
+                <h2>CSS Variables Reference</h2>
+                <p>Use these CSS variables throughout your codebase for consistent color and spacing application.</p>
+
+                <div class="usage-example">
+                    <h5>Color Variables</h5>
+                    <p><code>var(--edzest-primary-color)</code> - #4748AC<br>
+                    <code>var(--edzest-secondary-color)</code> - #8A8BFF<br>
+                    <code>var(--edzest-accent-color)</code> - #FFB870<br>
+                    <code>var(--edzest-neutral-light-color)</code> - #F5F6FA<br>
+                    <code>var(--edzest-neutral-dark-color)</code> - #2A2A40</p>
+                </div>
+            </section>
+
+            <!-- How to Use Section -->
+            <section id="usage" class="section">
+                <div class="section-number">06</div>
+                <h2>How to Use This CSS File</h2>
+                <p>Follow these steps to integrate the Edzest Brand CSS into your project.</p>
+
+                <div class="subsection">
+                    <h3>Method 1: CDN (Recommended)</h3>
+                    <p>Link directly to the CSS file from GitHub Pages:</p>
+                    <div class="usage-example">
+                        <h5>HTML</h5>
+                        <pre><code>&lt;link rel="stylesheet" href="https://edzest.github.io/edzest-brand/edzest-brand.css"&gt;</code></pre>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3>Method 2: Download and Include</h3>
+                    <p>Download the CSS file and include it in your project:</p>
+                    <div class="usage-example">
+                        <h5>Step 1: Download</h5>
+                        <p>Download <code>edzest-brand.css</code> from this repository.</p>
+                        
+                        <h5>Step 2: Include in HTML</h5>
+                        <pre><code>&lt;link rel="stylesheet" href="path/to/edzest-brand.css"&gt;</code></pre>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3>Using CSS Variables</h3>
+                    <p>You can use the CSS variables directly in your stylesheets:</p>
+                    <div class="usage-example">
+                        <h5>Example</h5>
+                        <pre><code>.my-custom-button {
+    background-color: var(--edzest-primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+}</code></pre>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3>Using Button Classes</h3>
+                    <p>Apply the button classes directly to your HTML elements:</p>
+                    <div class="usage-example">
+                        <h5>HTML</h5>
+                        <pre><code>&lt;button class="edzest-button"&gt;Click Me&lt;/button&gt;
+&lt;a href="#" class="edzest-button"&gt;Link Button&lt;/a&gt;</code></pre>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3>Using Utility Classes</h3>
+                    <p>Apply utility classes for quick styling:</p>
+                    <div class="usage-example">
+                        <h5>Examples</h5>
+                        <pre><code>&lt;div class="edzest-bg-primary"&gt;Primary Background&lt;/div&gt;
+&lt;p class="edzest-text-accent"&gt;Accent Text Color&lt;/p&gt;
+&lt;section class="edzest-section"&gt;Section with padding&lt;/section&gt;</code></pre>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h3>Note on Fonts</h3>
+                    <p><strong>Important:</strong> The CSS file references 'Sentient' and 'GeneralSans' fonts. You'll need to:</p>
+                    <ol>
+                        <li>Include the font files in your project, or</li>
+                        <li>Use Google Fonts or another font service, or</li>
+                        <li>Override the font-family in your CSS to use your own fonts</li>
+                    </ol>
+                    <div class="usage-example">
+                        <h5>Override Fonts Example</h5>
+                        <pre><code>/* Override to use system fonts */
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+body, p {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}</code></pre>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
+

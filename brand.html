@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edzest Brand Guidelines</title>
+    <link rel="stylesheet" href="edzest-brand.css">
+    <link rel="stylesheet" href="brand-docs.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--edzest-neutral-light-color);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .brand-page-header {
+            background-color: white;
+            padding: 1.5rem 2rem;
+            border-bottom: 1px solid #e0e0e0;
+            margin-bottom: 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .brand-page-header .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+        }
+        .brand-page-header .logo-link {
+            display: inline-block;
+            text-decoration: none;
+        }
+        .brand-page-header .logo-link img {
+            height: 50px;
+        }
+        .brand-content {
+            display: flex;
+            flex: 1;
+            position: relative;
+        }
+        .table-of-contents-sidebar {
+            flex-shrink: 0;
+            width: 280px;
+            background-color: white;
+            border-right: 1px solid #e0e0e0;
+            position: sticky;
+            top: 73px;
+            height: calc(100vh - 73px);
+            overflow-y: auto;
+        }
+        .table-of-contents {
+            padding: 2rem;
+            height: 100%;
+        }
+        .brand-main-content {
+            flex: 1;
+            min-width: 0;
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        .table-of-contents h3 {
+            font-family: 'Sentient', Arial, sans-serif;
+            font-size: 1.5rem;
+            color: var(--edzest-neutral-dark-color);
+            margin-bottom: 1.5rem;
+        }
+        .toc-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .toc-list li {
+            margin-bottom: 0.75rem;
+        }
+        .toc-list a {
+            font-family: 'GeneralSans', Arial, sans-serif;
+            font-size: 1rem;
+            color: var(--edzest-primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+        .toc-list a:hover {
+            color: var(--edzest-secondary-color);
+            text-decoration: none;
+            transform: translateX(8px);
+            transition: color 0.3s ease, transform 0.2s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        .toc-list a::before {
+            content: "→";
+            margin-right: 0.5rem;
+            color: var(--edzest-accent-color);
+        }
+        .brand-header {
+            margin-bottom: 4rem;
+        }
+        .brand-header h1 {
+            font-family: 'Sentient', Arial, sans-serif;
+            font-size: 3rem;
+            color: var(--edzest-neutral-dark-color);
+            margin-bottom: 1rem;
+        }
+        .brand-header p {
+            font-family: 'GeneralSans', Arial, sans-serif;
+            font-size: 1.25rem;
+            color: var(--edzest-neutral-dark-color);
+            line-height: 1.6;
+        }
+        html {
+            scroll-padding-top: 90px;
+            scroll-behavior: smooth;
+        }
+        .section {
+            margin-bottom: 5rem;
+            scroll-margin-top: 90px;
+        }
+        .section-number {
+            font-family: 'Sentient', Arial, sans-serif;
+            font-size: 0.9rem;
+            color: var(--edzest-primary-color);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .section h2 {
+            font-family: 'Sentient', Arial, sans-serif;
+            font-size: 2.5rem;
+            color: var(--edzest-neutral-dark-color);
+            margin-bottom: 2rem;
+        }
+        .section p {
+            font-family: 'GeneralSans', Arial, sans-serif;
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--edzest-neutral-dark-color);
+            margin-bottom: 2rem;
+        }
+        .subsection {
+            margin-bottom: 3rem;
+        }
+        .subsection h3 {
+            font-family: 'Sentient', Arial, sans-serif;
+            font-size: 1.75rem;
+            color: var(--edzest-neutral-dark-color);
+            margin-bottom: 1.5rem;
+        }
+        .subsection h4 {
+            font-family: 'Sentient', Arial, sans-serif;
+            font-size: 1.25rem;
+            color: var(--edzest-neutral-dark-color);
+            margin-bottom: 1rem;
+        }
+        .font-showcase {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+        .font-sample {
+            margin-bottom: 2rem;
+        }
+        .font-sample h5 {
+            font-family: 'GeneralSans', Arial, sans-serif;
+            font-size: 0.875rem;
+            color: #666;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .font-sample .sample {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+        .font-sample .description {
+            font-family: 'GeneralSans', Arial, sans-serif;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .color-card {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+        .color-swatch {
+            width: 100%;
+            height: 120px;
+            border-radius: 6px;
+            margin-bottom: 1rem;
+        }
+        .color-info h4 {
+            font-family: 'Sentient', Arial, sans-serif;
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+        .color-info p {
+            font-family: 'GeneralSans', Arial, sans-serif;
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 0.75rem;
+        }
+        .color-code {
+            font-family: 'GeneralSans', Arial, sans-serif;
+            font-size: 0.875rem;
+            background: var(--neutral-light-color);
+            padding: 0.5rem 0.75rem;
+            border-radius: 4px;
+            display: inline-block;
+        }
+        .usage-example {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            border-left: 4px solid var(--edzest-primary-color);
+        }
+        .usage-example h5 {
+            font-family: 'Sentient', Arial, sans-serif;
+            font-size: 1rem;
+            margin-bottom: 0.75rem;
+        }
+        .usage-example p {
+            font-family: 'GeneralSans', Arial, sans-serif;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+        @media (max-width: 968px) {
+            body {
+                flex-direction: column;
+            }
+            .brand-content {
+                flex-direction: column;
+            }
+            .table-of-contents-sidebar {
+                width: 100%;
+                position: static;
+                height: auto;
+                border-right: none;
+                border-bottom: 1px solid #e0e0e0;
+            }
+            .table-of-contents {
+                margin-bottom: 0;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+                border-radius: 0;
+            }
+            .brand-main-content {
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="brand-page-header">
+        <div class="container">
+            <a href="index.html" class="logo-link">
+                <span class="logo-text">Edzest Brand</span>
+            </a>
+        </div>
+    </header>
+
+    <div class="brand-content">
+        <!-- Table of Contents Sidebar -->
+        <aside class="table-of-contents-sidebar">
+            <div class="table-of-contents">
+                <ul class="toc-list">
+                    <li><a href="#colors">01 Colors</a></li>
+                    <li><a href="#typography">02 Typography</a></li>
+                    <li><a href="#typography-hierarchy">03 Typography Hierarchy</a></li>
+                    <li><a href="#spacing-layout">04 Spacing & Layout</a></li>
+                    <li><a href="#css-variables">05 CSS Variables Reference</a></li>
+                    <li><a href="#buttons">06 Buttons</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <div class="brand-main-content">
+            <div class="brand-header">
+                <h1>Brand Center</h1>
+                <p>We care about our brand. Here's everything you need to use it well.</p>
+            </div>
+
+        <!-- Colors Section -->
+        <section id="colors" class="section">
+            <div class="section-number">01</div>
+            <h2>Colors</h2>
+        <p>We use a carefully curated color palette to represent the Edzest brand. Here's our guidelines for how and where we use the colors for visual consistency and polish.</p>
+
+        <div class="subsection">
+            <h3>Core Brand Colors</h3>
+            
+            <div class="color-grid">
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #4748AC;"></div>
+                    <div class="color-info">
+                        <h4>Primary</h4>
+                        <p>The main brand color. Used for primary CTAs, buttons, links, and key brand elements. It represents trust, professionalism, and expertise.</p>
+                        <div class="color-code">hex: #4748AC<br>rgb: 71, 72, 172</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #8A8BFF;"></div>
+                    <div class="color-info">
+                        <h4>Secondary</h4>
+                        <p>A lighter variation of the primary color. Used for hover states, secondary buttons, and background sections. Adds depth and visual interest.</p>
+                        <div class="color-code">hex: #8A8BFF<br>rgb: 138, 139, 255</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #FFB870;"></div>
+                    <div class="color-info">
+                        <h4>Accent</h4>
+                        <p>The brand accent color. Used for highlights, callouts, and drawing attention to important elements. Adds warmth and energy to the design.</p>
+                        <div class="color-code">hex: #FFB870<br>rgb: 255, 184, 112</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="subsection">
+            <h3>Neutral Colors</h3>
+            
+            <div class="color-grid">
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #2A2A40;"></div>
+                    <div class="color-info">
+                        <h4>Neutral Dark</h4>
+                        <p>Our version of black. Primarily used for heading text and high-contrast elements. Ensures excellent readability and hierarchy.</p>
+                        <div class="color-code">hex: #2A2A40<br>rgb: 42, 42, 64</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #F5F6FA; border: 1px solid #e0e0e0;"></div>
+                    <div class="color-info">
+                        <h4>Neutral Light</h4>
+                        <p>Used as a neutral background color for sections. Provides subtle contrast and visual separation between content areas.</p>
+                        <div class="color-code">hex: #F5F6FA<br>rgb: 245, 246, 250</div>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #FFFFFF; border: 1px solid #e0e0e0;"></div>
+                    <div class="color-info">
+                        <h4>White</h4>
+                        <p>Used as the primary background color and for text/icons on darker backgrounds. Provides clean, modern aesthetic.</p>
+                        <div class="color-code">hex: #FFFFFF<br>rgb: 255, 255, 255</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="usage-example">
+            <h5>Color Usage Guidelines</h5>
+            <p><strong>Primary (#4748AC):</strong> Buttons, links, borders, icons, section backgrounds<br>
+            <strong>Secondary (#8A8BFF):</strong> Hover states, secondary backgrounds, accents<br>
+            <strong>Accent (#FFB870):</strong> Highlights, callouts, special emphasis<br>
+            <strong>Neutral Dark (#2A2A40):</strong> All heading text, high-contrast elements<br>
+            <strong>Neutral Light (#F5F6FA):</strong> Section backgrounds, card backgrounds<br>
+            <strong>White (#FFFFFF):</strong> Primary page background, card backgrounds, text on dark</p>
+        </div>
+    </section>
+
+        <!-- Typography Section -->
+        <section id="typography" class="section">
+            <div class="section-number">02</div>
+            <h2>Typography</h2>
+        <p>We use a combination of serif and sans-serif fonts across the Edzest brand. Sentient (serif) is used for headings and display text, while GeneralSans (sans-serif) is used for body text and UI elements.</p>
+
+        <div class="subsection">
+            <h3>Sentient - Serif</h3>
+            <p>Sentient is our primary typeface for headings, titles, and display text. It adds elegance and authority to our brand communication.</p>
+            
+            <div class="font-showcase">
+                <div class="font-sample">
+                    <h5>Sentient - Regular</h5>
+                    <div class="sample" style="font-family: 'Sentient', Arial, sans-serif;">Manage Projects Better!</div>
+                    <div class="description">Used for main headings, section titles, and prominent display text.</div>
+                </div>
+                <div class="font-sample">
+                    <h5>Sentient - Bold</h5>
+                    <div class="sample" style="font-family: 'Sentient-Bold', Arial, sans-serif; font-weight: bold;">What is PMP®?</div>
+                    <div class="description">Used for emphasis in headings and important callouts.</div>
+                </div>
+            </div>
+
+            <div class="usage-example">
+                <h5>Usage Guidelines</h5>
+                <p>• Use for all h1, h2, h3 headings<br>
+                • Font sizes: 3.5rem (hero), 2.5rem (section headings), 1.75rem (card titles)<br>
+                • Line-height: 1.2 for headings<br>
+                • Color: var(--neutral-dark-color) for headings</p>
+            </div>
+        </div>
+
+        <div class="subsection">
+            <h3>GeneralSans - Sans Serif</h3>
+            <p>GeneralSans is our workhorse typeface for body text, descriptions, and all UI elements. It ensures excellent readability across all devices.</p>
+            
+            <div class="font-showcase">
+                <div class="font-sample">
+                    <h5>GeneralSans - Regular</h5>
+                    <div class="sample" style="font-family: 'GeneralSans', Arial, sans-serif; font-size: 1.5rem;">Your one stop solution to confidently study for the PMP® exam and pass in the first attempt.</div>
+                    <div class="description">Used for body text, descriptions, paragraphs, and form inputs.</div>
+                </div>
+                <div class="font-sample">
+                    <h5>GeneralSans - Bold</h5>
+                    <div class="sample" style="font-family: 'GeneralSans-Bold', Arial, sans-serif; font-weight: bold; font-size: 1.5rem;">Enroll Now</div>
+                    <div class="description">Used for buttons, emphasis, and important UI elements.</div>
+                </div>
+            </div>
+
+            <div class="usage-example">
+                <h5>Usage Guidelines</h5>
+                <p>• Use for all body text, paragraphs, and descriptions<br>
+                • Font sizes: 1.25rem (subheadings), 1rem (body), 0.95rem (small text)<br>
+                • Line-height: 1.6 for body text<br>
+                • Font-weight: 400 (regular), 500-600 (medium/bold for emphasis)</p>
+            </div>
+        </div>
+    </section>
+
+        <!-- Typography Hierarchy Section -->
+        <section id="typography-hierarchy" class="section">
+            <div class="section-number">03</div>
+            <h2>Typography Hierarchy</h2>
+        <p>Our typography system creates clear visual hierarchy and ensures consistent communication across all touchpoints.</p>
+
+        <div class="font-showcase">
+            <div class="font-sample">
+                <h5>Hero Heading (H1)</h5>
+                <div class="sample" style="font-family: 'Sentient', Arial, sans-serif; font-size: 3.5rem; line-height: 1.2;">Manage Projects Better!</div>
+                <div class="description">Font: Sentient | Size: 3.5rem | Line-height: 1.2 | Color: Neutral Dark</div>
+            </div>
+
+            <div class="font-sample">
+                <h5>Section Heading (H2/H3)</h5>
+                <div class="sample" style="font-family: 'Sentient', Arial, sans-serif; font-size: 2.5rem; line-height: 1.2;">What is PMP®?</div>
+                <div class="description">Font: Sentient | Size: 2.5rem | Line-height: 1.2 | Color: Neutral Dark</div>
+            </div>
+
+            <div class="font-sample">
+                <h5>Subheading / Description</h5>
+                <div class="sample" style="font-family: 'GeneralSans', Arial, sans-serif; font-size: 1.25rem; line-height: 1.6; font-weight: 400;">Your one stop solution to confidently study for the PMP® exam and pass in the first attempt.</div>
+                <div class="description">Font: GeneralSans | Size: 1.25rem | Line-height: 1.6 | Weight: 400</div>
+            </div>
+
+            <div class="font-sample">
+                <h5>Body Text</h5>
+                <div class="sample" style="font-family: 'GeneralSans', Arial, sans-serif; font-size: 1rem; line-height: 1.6; font-weight: 400;">The PMP® exam is a globally recognized certification that validates your expertise in Project Management, making you stand out in the industry.</div>
+                <div class="description">Font: GeneralSans | Size: 1rem | Line-height: 1.6 | Weight: 400</div>
+            </div>
+
+            <div class="font-sample">
+                <h5>Button Text</h5>
+                <div class="sample" style="font-family: 'GeneralSans', Arial, sans-serif; font-size: 1rem; font-weight: 500;">Enroll Now</div>
+                <div class="description">Font: GeneralSans | Size: 1rem | Weight: 500-600</div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Spacing & Layout Section -->
+        <section id="spacing-layout" class="section">
+            <div class="section-number">04</div>
+            <h2>Spacing & Layout</h2>
+        <p>Consistent spacing creates rhythm and improves readability throughout the design.</p>
+
+        <div class="usage-example">
+            <h5>Spacing Guidelines</h5>
+            <p><strong>Section Padding:</strong> 5-6rem vertical padding for major sections<br>
+            <strong>Element Margins:</strong> 1rem between related elements, 2rem between sections<br>
+            <strong>Card Padding:</strong> 1-2rem internal padding<br>
+            <strong>Gap Spacing:</strong> 1rem for card gaps, 2rem for larger element spacing<br>
+            <strong>Max Width:</strong> 1200px for content containers, centered on page</p>
+        </div>
+    </section>
+
+        <!-- CSS Variables Reference -->
+        <section id="css-variables" class="section">
+            <div class="section-number">05</div>
+            <h2>CSS Variables Reference</h2>
+        <p>Use these CSS variables throughout the codebase for consistent color and spacing application.</p>
+
+        <div class="usage-example">
+            <h5>Color Variables</h5>
+            <p><code>var(--primary-color)</code> - #4748AC<br>
+            <code>var(--secondary-color)</code> - #8A8BFF<br>
+            <code>var(--accent-color)</code> - #FFB870<br>
+            <code>var(--neutral-light-color)</code> - #F5F6FA<br>
+            <code>var(--neutral-dark-color)</code> - #2A2A40</p>
+        </div>
+    </section>
+
+        <!-- Buttons Section -->
+        <section id="buttons" class="section">
+            <div class="section-number">06</div>
+            <h2>Buttons</h2>
+            <p>Buttons are a key interactive element in our design system. They guide users through actions and create clear calls-to-action throughout the interface.</p>
+
+            <div class="subsection">
+                <h3>Primary Button (Action Button)</h3>
+                <p>The primary button is used for main actions like "Enroll Now", "Learn More", and form submissions. It uses our primary brand color and includes smooth hover effects.</p>
+                
+                <div class="font-showcase">
+                    <div class="font-sample">
+                        <h5>Default State</h5>
+                        <div style="margin: 1rem 0;">
+                            <button class="action-button">Enroll Now</button>
+                        </div>
+                        <div class="description">Background: Primary (#4748AC) | Text: White | Border-radius: 8px | Padding: 1rem 2.5rem | Hover to see interaction</div>
+                    </div>
+                    <div class="font-sample">
+                        <h5>Full Width (Card Buttons)</h5>
+                        <div style="margin: 1rem 0;">
+                            <button class="action-button" style="width: 100%;">Learn More</button>
+                        </div>
+                        <div class="description">Used in cards where buttons span full width</div>
+                    </div>
+                </div>
+
+                <div class="usage-example">
+                    <h5>Button Specifications</h5>
+                    <p><strong>Font:</strong> GeneralSans<br>
+                    <strong>Font Size:</strong> 1rem<br>
+                    <strong>Font Weight:</strong> 600<br>
+                    <strong>Padding:</strong> 1rem 2.5rem (vertical horizontal)<br>
+                    <strong>Border Radius:</strong> 8px<br>
+                    <strong>Min Width:</strong> 160px<br>
+                    <strong>Background Color:</strong> var(--primary-color) (#4748AC)<br>
+                    <strong>Text Color:</strong> White<br>
+                    <strong>Transition:</strong> all 0.3s ease</p>
+                </div>
+
+                <div class="usage-example">
+                    <h5>Hover State</h5>
+                    <p><strong>Background Color:</strong> var(--secondary-color) (#8A8BFF)<br>
+                    <strong>Transform:</strong> translateY(-2px) - slight lift effect<br>
+                    <strong>Box Shadow:</strong> 0 6px 20px rgba(71, 72, 172, 0.3) - subtle shadow</p>
+                </div>
+
+                <div class="usage-example">
+                    <h5>Active State</h5>
+                    <p><strong>Transform:</strong> translateY(0) - returns to original position</p>
+                </div>
+
+                <div class="usage-example">
+                    <h5>Usage Guidelines</h5>
+                    <p>• Use for primary calls-to-action (Enroll Now, Learn More, Submit)<br>
+                    • Can be full-width in cards (width: 100%)<br>
+                    • Align to flex-start by default, or center when needed<br>
+                    • Maintain consistent spacing (margin-top: 0.5rem)<br>
+                    • Ensure sufficient contrast for accessibility</p>
+                </div>
+        </div>
+    </section>
+        </div>
+    </div>
+</body>
+</html>
+
